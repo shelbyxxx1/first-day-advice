@@ -1,0 +1,8 @@
+submission: 01a25e58-2833-73eb-9868-ae775bf6e740
+competition: u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc
+repo: https://github.com/shelbyxxx1/first-day-advice
+commit: 87677337bdb5a3bc1fb921a2f2c955ad446d4a13
+title: Save One Checked Fact
+submitted: 2026-12-10T05:06:05Z
+kit check: 16 passed, 0 failed, 6 skipped
+owner view: submitted, checks pass (repo_readme, repo_about), blind round 1 cutoff 2026-12-11T01:43:32Z, entries close 2026-12-13T01:45:00Z
